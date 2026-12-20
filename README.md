@@ -1,8 +1,8 @@
 # Caught Red-Handed: The Guilty Cat — Interrogation
 
 [![make.fun](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
-[![rank](https://make.fun/badge/lightxa/makefun-u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d-v3/rank.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
-[![reward](https://make.fun/badge/lightxa/makefun-u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d-v3/reward.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
+[![rank](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/lightxa/makefun-u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d-v3/rank.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
+[![reward](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/lightxa/makefun-u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d-v3/reward.svg)](https://make.fun/bounty/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
 
 A wordless interrogation-room gag: an orange cat sits under a single hanging
 lamp with both paws raised in surrender, trembling, sweating, teeth clenched
